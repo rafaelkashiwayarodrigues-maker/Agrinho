@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroForte — Da Terra à Mesa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">✦</span>
+        <span class="logo__text">AgroForte</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#produtos" class="nav__link">Produtos</a>
+        <a href="#galeria" class="nav__link">Galeria</a>
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#contato" class="nav__link nav__link--cta">Contato</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&auto=format&fit=crop&q=80" alt="Campo dourado ao entardecer" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Colheita &amp; Excelência</p>
+      <h1 class="hero__title reveal">
+        Da terra nasce<br />
+        <em>o que alimenta</em><br />
+        o mundo.
+      </h1>
+      <p class="hero__sub reveal">Soluções agrícolas de alto desempenho para o produtor moderno. Tecnologia e tradição no campo.</p>
+      <div class="hero__actions reveal">
+        <a href="#produtos" class="btn btn--primary">Ver Produtos</a>
+        <a href="#sobre" class="btn btn--ghost">Nossa História</a>
+      </div>
+    </div>
+    <div class="hero__stats reveal">
+      <div class="stat">
+        <span class="stat__num">38K</span>
+        <span class="stat__label">Hectares atendidos</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">12+</span>
+        <span class="stat__label">Anos no campo</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">97%</span>
+        <span class="stat__label">Satisfação dos clientes</span>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Role para baixo</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SEED DIVIDER -->
+  <div class="seed-divider" aria-hidden="true">
+    <div class="seed-track" id="seedTrack"></div>
+  </div>
+
+  <!-- PRODUTOS -->
+  <section class="section produtos" id="produtos">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">O que oferecemos</p>
+        <h2 class="section__title">Produtos para cada<br />etapa da lavoura</h2>
+      </div>
+      <div class="cards-grid">
+
+        <article class="card reveal" data-color="green">
+          <div class="card__icon">🌱</div>
+          <h3 class="card__title">Sementes Selecionadas</h3>
+          <p class="card__desc">Variedades certificadas de alta performance, adaptadas ao cerrado e ao sul do Brasil. Mais produção por hectare.</p>
+          <a href="#contato" class="card__link">Solicitar cotação →</a>
+        </article>
+
+        <article class="card reveal" data-color="gold">
+          <div class="card__icon">💧</div>
+          <h3 class="card__title">Irrigação Inteligente</h3>
+          <p class="card__desc">Sistemas de gotejamento e aspersão com monitoramento IoT em tempo real. Economia de água de até 40%.</p>
+          <a href="#contato" class="card__link">Solicitar cotação →</a>
+        </article>
+
+        <article class="card reveal" data-color="brown">
+          <div class="card__icon">🌿</div>
+          <h3 class="card__title">Fertilizantes Naturais</h3>
+          <p class="card__desc">Compostos orgânicos e biológicos que enriquecem o solo sem agredir o ecossistema. Agricultura sustentável de verdade.</p>
+          <a href="#contato" class="card__link">Solicitar cotação →</a>
+        </article>
+
+        <article class="card reveal" data-color="green">
+          <div class="card__icon">🚜</div>
+          <h3 class="card__title">Maquinário Agrícola</h3>
+          <p class="card__desc">Colheitadeiras, tratores e implementos de última geração. Assistência técnica em todo o Paraná e Santa Catarina.</p>
+          <a href="#contato" class="card__link">Solicitar cotação →</a>
+        </article>
+
+        <article class="card reveal" data-color="gold">
+          <div class="card__icon">🔬</div>
+          <h3 class="card__title">Análise de Solo</h3>
+          <p class="card__desc">Laudos técnicos detalhados com recomendações de correção e adubação personalizadas para sua propriedade.</p>
+          <a href="#contato" class="card__link">Solicitar cotação →</a>
+        </article>
+
+        <article class="card reveal" data-color="brown">
+          <div class="card__icon">📡</div>
+          <h3 class="card__title">Agro Tecnologia</h3>
+          <p class="card__desc">Drones, sensores e software de gestão agrícola. Precisão no mapeamento e controle da sua lavoura por satélite.</p>
+          <a href="#contato" class="card__link">Solicitar cotação →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__eyebrow">Nosso trabalho</p>
+        <h2 class="section__title">O campo em imagens</h2>
+      </div>
+    </div>
+    <div class="slideshow" id="slideshow">
+      <div class="slideshow__track" id="slideshowTrack">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1200&auto=format&fit=crop&q=80" alt="Lavoura de soja ao amanhecer" />
+          <div class="slide__caption">Lavoura de soja — Paraná</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=1200&auto=format&fit=crop&q=80" alt="Trator no campo" />
+          <div class="slide__caption">Operação de preparo do solo — Mato Grosso</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200&auto=format&fit=crop&q=80" alt="Colheita de trigo" />
+          <div class="slide__caption">Colheita de trigo — Rio Grande do Sul</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1471194402529-8e0f5a675de6?w=1200&auto=format&fit=crop&q=80" alt="Plantação de milho" />
+          <div class="slide__caption">Plantação de milho safrinha — Goiás</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=1200&auto=format&fit=crop&q=80" alt="Fazenda sustentável" />
+          <div class="slide__caption">Fazenda sustentável — Santa Catarina</div>
+        </div>
+      </div>
+      <button class="slideshow__btn slideshow__btn--prev" id="slidePrev" aria-label="Anterior">&#8592;</button>
+      <button class="slideshow__btn slideshow__btn--next" id="slideNext" aria-label="Próximo">&#8594;</button>
+      <div class="slideshow__dots" id="slideDots"></div>
+    </div>
+  </section>
+
+  <!-- SEED DIVIDER -->
+  <div class="seed-divider seed-divider--light" aria-hidden="true">
+    <div class="seed-track" id="seedTrack2"></div>
+  </div>
+
+  <!-- SOBRE -->
+  <section class="section sobre" id="sobre">
+    <div class="container sobre__grid">
+      <div class="sobre__media reveal">
+        <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=800&auto=format&fit=crop&q=80" alt="Produtor rural no campo" class="sobre__img" />
+        <div class="sobre__badge">
+          <span class="sobre__badge-num">12</span>
+          <span class="sobre__badge-text">anos<br />no campo</span>
+        </div>
+      </div>
+      <div class="sobre__text">
+        <p class="section__eyebrow reveal">Quem somos</p>
+        <h2 class="section__title reveal">Nascemos no campo.<br />Crescemos com ele.</h2>
+        <p class="sobre__p reveal">A AgroForte surgiu de uma família de agricultores do sudoeste do Paraná que entendia na pele os desafios de quem planta. Ao longo de mais de uma década, transformamos essa vivência em um portfólio completo de soluções para o produtor moderno.</p>
+        <p class="sobre__p reveal">Combinamos o conhecimento tradicional com tecnologia de ponta, atendendo desde pequenas propriedades familiares até grandes fazendas corporativas. Nosso compromisso é simples: fazer sua lavoura prosperar.</p>
+        <div class="sobre__values reveal">
+          <div class="value">
+            <span class="value__icon">🌍</span>
+            <span class="value__label">Sustentabilidade</span>
+          </div>
+          <div class="value">
+            <span class="value__icon">🤝</span>
+            <span class="value__label">Parceria</span>
+          </div>
+          <div class="value">
+            <span class="value__icon">⚙️</span>
+            <span class="value__label">Inovação</span>
+          </div>
+          <div class="value">
+            <span class="value__icon">🌾</span>
+            <span class="value__label">Tradição</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section contato" id="contato">
+    <div class="contato__bg">
+      <img src="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?w=1600&auto=format&fit=crop&q=80" alt="Vista aérea de lavoura" />
+      <div class="contato__overlay"></div>
+    </div>
+    <div class="container contato__inner">
+      <div class="contato__info reveal">
+        <p class="section__eyebrow section__eyebrow--light">Fale conosco</p>
+        <h2 class="section__title section__title--light">Vamos cultivar<br />uma parceria.</h2>
+        <p class="contato__p">Nossa equipe técnica está pronta para visitar sua propriedade e apresentar as melhores soluções para o seu tipo de cultivo.</p>
+        <div class="contato__details">
+          <div class="detail">
+            <span class="detail__icon">📍</span>
+            <span>Dois Vizinhos, Paraná — Brasil</span>
+          </div>
+          <div class="detail">
+            <span class="detail__icon">📞</span>
+            <span>(46) 99999-0000</span>
+          </div>
+          <div class="detail">
+            <span class="detail__icon">✉️</span>
+            <span>contato@agroforte.com.br</span>
+          </div>
+        </div>
+      </div>
+      <form class="form reveal" id="contactForm" novalidate>
+        <div class="form__group">
+          <label for="nome" class="form__label">Nome completo</label>
+          <input type="text" id="nome" name="nome" class="form__input" placeholder="João da Silva" />
+          <span class="form__error" id="nomeError"></span>
+        </div>
+        <div class="form__group">
+          <label for="email" class="form__label">E-mail</label>
+          <input type="email" id="email" name="email" class="form__input" placeholder="joao@fazenda.com.br" />
+          <span class="form__error" id="emailError"></span>
+        </div>
+        <div class="form__group">
+          <label for="cultura" class="form__label">Cultura principal</label>
+          <select id="cultura" name="cultura" class="form__input form__select">
+            <option value="">Selecione uma cultura</option>
+            <option>Soja</option>
+            <option>Milho</option>
+            <option>Trigo</option>
+            <option>Café</option>
+            <option>Cana-de-açúcar</option>
+            <option>Outra</option>
+          </select>
+          <span class="form__error" id="culturaError"></span>
+        </div>
+        <div class="form__group">
+          <label for="mensagem" class="form__label">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" class="form__input form__textarea" rows="4" placeholder="Conte sobre sua propriedade e necessidades..."></textarea>
+          <span class="form__error" id="mensagemError"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+          <span class="btn__text">Enviar mensagem</span>
+          <span class="btn__loading" hidden>Enviando…</span>
+        </button>
+        <div class="form__success" id="formSuccess" hidden>
+          ✅ Mensagem enviada! Entraremos em contato em até 24h.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">
+          <span class="logo__mark">✦</span>
+          <span class="logo__text">AgroForte</span>
+        </a>
+        <p class="footer__tagline">Da terra nasce o que alimenta o mundo.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#produtos">Produtos</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" class="social-link">IG</a>
+        <a href="#" aria-label="Facebook" class="social-link">FB</a>
+        <a href="#" aria-label="WhatsApp" class="social-link">WA</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 AgroForte. Todos os direitos reservados. Dois Vizinhos, PR.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
